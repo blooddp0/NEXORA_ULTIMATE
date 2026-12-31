@@ -1,0 +1,56 @@
+2026-12-31 13:29:54,130 [INFO] nexora.app: Démarrage de NEXORA ULTIMATE 4.0
+2026-12-31 13:29:57,437 [INFO] nexora.app: Démarrage de NEXORA ULTIMATE 4.0
+2026-12-31 13:30:20,969 [INFO] nexora.app: Démarrage de NEXORA ULTIMATE 4.0
+2026-12-31 13:30:21,033 [INFO] nexora.database: Schéma de base de données initialisé : C:\Users\illie\OneDrive\Bureau\NEXORA_ULTIMATE\data\nexora.db
+2026-12-31 13:37:37,585 [INFO] nexora.app: Démarrage de NEXORA ULTIMATE 4.0
+2026-12-31 13:37:37,588 [INFO] nexora.database: Schéma de base de données initialisé : C:\Users\illie\OneDrive\Bureau\NEXORA_ULTIMATE\data\nexora.db
+2026-12-31 13:37:38,154 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-31 13:37:38,155 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-31 13:37:47,350 [INFO] werkzeug: 127.0.0.1 - - [31/Dec/2026 13:37:47] "GET /api/health HTTP/1.1" 200 -
+2026-12-31 13:39:26,157 [INFO] nexora.app: Démarrage de NEXORA ULTIMATE 4.0
+2026-12-31 13:39:26,160 [INFO] nexora.database: Schéma de base de données initialisé : C:\Users\illie\OneDrive\Bureau\NEXORA_ULTIMATE\data\nexora.db
+2026-12-31 13:39:26,186 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-31 13:39:26,186 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-31 13:40:08,381 [INFO] werkzeug: 127.0.0.1 - - [31/Dec/2026 13:40:08] "[33mGET / HTTP/1.1[0m" 404 -
+2026-12-31 13:40:08,500 [INFO] werkzeug: 127.0.0.1 - - [31/Dec/2026 13:40:08] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-12-31 13:41:15,410 [INFO] nexora.app: Démarrage de NEXORA ULTIMATE 4.0
+2026-12-31 13:41:15,413 [INFO] nexora.database: Schéma de base de données initialisé : C:\Users\illie\OneDrive\Bureau\NEXORA_ULTIMATE\data\nexora.db
+2026-12-31 13:41:15,439 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-31 13:41:15,439 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-31 13:41:53,230 [INFO] werkzeug: 127.0.0.1 - - [31/Dec/2026 13:41:53] "[33mGET / HTTP/1.1[0m" 404 -
+2026-12-31 13:42:12,463 [INFO] werkzeug: 127.0.0.1 - - [31/Dec/2026 13:42:12] "[33mGET / HTTP/1.1[0m" 404 -
+2026-12-31 14:59:39,120 [INFO] nexora.app: Démarrage de NEXORA ULTIMATE 4.0
+2026-12-31 14:59:39,123 [INFO] nexora.database: Schéma de base de données initialisé : C:\Users\illie\OneDrive\Bureau\NEXORA_ULTIMATE\data\nexora.db
+2026-12-31 14:59:39,157 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-31 14:59:39,157 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-31 15:00:01,745 [INFO] nexora.app: Démarrage de NEXORA ULTIMATE 4.0
+2026-12-31 15:00:01,748 [INFO] nexora.database: Schéma de base de données initialisé : C:\Users\illie\OneDrive\Bureau\NEXORA_ULTIMATE\data\nexora.db
+2026-12-31 15:00:01,772 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-31 15:00:01,772 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-31 15:01:13,705 [INFO] nexora.app: Démarrage de NEXORA ULTIMATE 4.0
+2026-12-31 15:01:13,709 [INFO] nexora.database: Schéma de base de données initialisé : C:\Users\illie\OneDrive\Bureau\NEXORA_ULTIMATE\data\nexora.db
+2026-12-31 15:01:13,748 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-31 15:01:13,748 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-31 15:02:33,211 [INFO] nexora.app: Démarrage de NEXORA ULTIMATE 4.0
+2026-12-31 15:02:33,286 [INFO] nexora.database: Schéma de base de données initialisé : C:\Users\illie\OneDrive\Bureau\NEXORA_ULTIMATE\data\nexora.db
+2026-12-31 15:02:33,322 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2026-12-31 15:02:33,322 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-31 15:02:51,776 [INFO] nexora.app: Démarrage de NEXORA ULTIMATE 4.0
+2026-12-31 15:02:51,779 [INFO] nexora.database: Schéma de base de données initialisé : C:\Users\illie\OneDrive\Bureau\NEXORA_ULTIMATE\data\nexora.db
+2026-12-31 15:09:02,527 [INFO] nexora.app: Démarrage de NEXORA ULTIMATE 4.0
+2026-12-31 15:09:02,530 [INFO] nexora.database: Schéma de base de données initialisé : C:\Users\illie\OneDrive\Bureau\NEXORA_ULTIMATE\data\nexora.db
+2026-12-31 15:09:02,557 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-31 15:09:02,557 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-31 15:09:11,165 [INFO] werkzeug: 127.0.0.1 - - [31/Dec/2026 15:09:11] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+2026-12-31 15:09:11,422 [INFO] werkzeug: 127.0.0.1 - - [31/Dec/2026 15:09:11] "GET /static/css/main.css HTTP/1.1" 200 -
+2026-12-31 15:09:11,528 [INFO] werkzeug: 127.0.0.1 - - [31/Dec/2026 15:09:11] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-12-31 16:07:33,187 [INFO] werkzeug: 127.0.0.1 - - [31/Dec/2026 16:07:33] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+2026-12-31 16:07:33,210 [INFO] werkzeug: 127.0.0.1 - - [31/Dec/2026 16:07:33] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -

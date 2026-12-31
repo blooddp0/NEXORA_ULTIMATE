@@ -1,0 +1,84 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Créer `models/conversation.py` : dataclasses `Message` (id, conversation_id, role, content, created_at) et `Conversation` (id, title, created_at, updated_at, message_count)": [
+      {
+        "executionId": "e90fcc1c-510f-4422-ba6b-c8975667514d",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798727147249
+      },
+      {
+        "executionId": "e90fcc1c-510f-4422-ba6b-c8975667514d",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798727193845
+      }
+    ],
+    "1.2 Ajouter la migration SQLite version 1 dans `MIGRATIONS` de `database.py` : tables `conversations` et `messages` avec contrainte `role IN ('user','assistant','system')`, clé étrangère CASCADE, et index `idx_messages_conv`": [
+      {
+        "executionId": "e90fcc1c-510f-4422-ba6b-c8975667514d",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798727152904
+      },
+      {
+        "executionId": "e90fcc1c-510f-4422-ba6b-c8975667514d",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798727194361
+      }
+    ],
+    "1.3 Vérifier qu'aucun test Phase 1 ne régresse après l'ajout de la migration en exécutant `pytest tests/test_startup.py -v` et en corrigeant tout échec": [
+      {
+        "executionId": "e90fcc1c-510f-4422-ba6b-c8975667514d",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798727207744
+      },
+      {
+        "executionId": "e90fcc1c-510f-4422-ba6b-c8975667514d",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798727229819
+      }
+    ],
+    "2.1 Créer `services/ai_service.py` — classe `OllamaClient` : `__init__(base_url, timeout)`, `is_available() -> bool` (GET `/api/tags`, retourne False sur toute exception réseau), `list_models() -> list[str]`, `chat(model, messages, temperature) -> str`": [
+      {
+        "executionId": "a66b996c-36e2-427a-8fba-402e691d03d6",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798727302567
+      },
+      {
+        "executionId": "a66b996c-36e2-427a-8fba-402e691d03d6",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798727816399
+      }
+    ],
+    "2.2 Créer `ContextManager` dans `services/ai_service.py` : `build(history, system_prompt) -> list[dict]` — fenêtre glissante `MAX_MESSAGES` (défaut 10), estimation tokens (4 chars = 1 token), troncature si dépassement `MAX_TOKENS_ESTIMATE` (défaut 4096)": [
+      {
+        "executionId": "a66b996c-36e2-427a-8fba-402e691d03d6",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798727311113
+      },
+      {
+        "executionId": "a66b996c-36e2-427a-8fba-402e691d03d6",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798727817024
+      }
+    ],
+    "2.3 Créer `AIService` dans `services/ai_service.py` avec toutes les méthodes publiques : `get_status()`, `get_config()`, `save_config()`, `list_conversations()`, `create_conversation()`, `get_conversation()`, `rename_conversation()`, `delete_conversation()`, `get_messages()`, `send_message()`": [
+      {
+        "executionId": "a66b996c-36e2-427a-8fba-402e691d03d6",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798727850978
+      },
+      {
+        "executionId": "a66b996c-36e2-427a-8fba-402e691d03d6",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798728116484
+      }
+    ],
+    "2.4 Implémenter le mode dégradé dans `AIService.send_message()` : Ollama absent → `{\"error\": True, \"code\": \"ollama_unavailable\", \"content\": \"\"}` ; aucun modèle → `{\"error\": True, \"code\": \"no_model_installed\", \"content\": \"\"}` ; ne jamais simuler une réponse IA": [
+      {
+        "executionId": "a66b996c-36e2-427a-8fba-402e691d03d6",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798728133119
+      }
+    ]
+  }
+}

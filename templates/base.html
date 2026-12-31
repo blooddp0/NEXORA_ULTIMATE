@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}NEXORA ULTIMATE 4.0{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="sidebar-logo">NEXORA <span>4.0</span></div>
+    <nav>
+      <a href="/" class="{{ 'active' if request.path == '/' else '' }}">&#127968; <span>Accueil</span></a>
+      <a href="#">&#128221; <span>Notes</span></a>
+      <a href="#">&#128269; <span>Recherche</span></a>
+      <a href="#">&#128376; <span>Graphe</span></a>
+      <a href="#">&#129504; <span>Assistant IA</span></a>
+      <a href="#">&#128202; <span>Tableau de bord</span></a>
+    </nav>
+    <div class="sidebar-footer">v4.0.0</div>
+  </aside>
+
+  <main class="main-content">
+    <div id="spinner">Chargement&#8230;</div>
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="page-footer">
+    NEXORA ULTIMATE 4.0 &#8212; Donn&#233;es locales uniquement
+  </footer>
+</body>
+</html>

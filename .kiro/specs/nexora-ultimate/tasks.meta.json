@@ -1,0 +1,525 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Créer la structure de répertoires du projet (`app.py`, `config.py`, `database.py`, `routes/`, `services/`, `models/`, `static/`, `templates/`, `data/`, `tests/`)": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719657598
+      },
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719669219
+      },
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719703777
+      }
+    ],
+    "1.2 Créer `config.py` avec les chemins par défaut (DB, sauvegardes, logs, plugins) et une clé secrète Flask générée aléatoirement au premier démarrage": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719657848
+      },
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719711270
+      },
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719738290
+      }
+    ],
+    "1.3 Créer `database.py` : connexion SQLite, gestionnaire de contexte transactionnel, fonction `init_db()` créant toutes les tables (notes, tags, note_tags, links, notes_fts, note_embeddings, config, plugins, schema_migrations)": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719658042
+      },
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719749333
+      },
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719842586
+      }
+    ],
+    "1.4 Implémenter `run_migrations()` dans `database.py` : lire la version courante depuis `schema_migrations`, appliquer les migrations manquantes dans l'ordre": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719658158
+      },
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719845014
+      }
+    ],
+    "1.5 Créer `app.py` avec la factory `create_app()`, enregistrer un blueprint vide de test, lancer le serveur sur `127.0.0.1:5000`": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719658247
+      },
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719853793
+      },
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798720304197
+      }
+    ],
+    "1.6 Créer `tests/conftest.py` avec les fixtures `app` (DB en mémoire) et `client` (client de test Flask)": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719658333
+      },
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719858995
+      },
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798720304845
+      }
+    ],
+    "1.7 Écrire un test de démarrage vérifiant que `create_app()` réussit et que `init_db()` crée bien toutes les tables attendues": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719658462
+      },
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798720323266
+      },
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798720693588
+      }
+    ],
+    "2.1 Créer `models/note.py` et `models/tag.py` (dataclasses `Note`, `Tag`)": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719658551
+      }
+    ],
+    "2.2 Implémenter `services/note_service.py` : méthodes `create`, `get`, `update`, `delete`, `list_all` avec validation (titre obligatoire, max 200 caractères)": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719658637
+      }
+    ],
+    "2.3 Créer `routes/notes.py` (blueprint `/notes`, `/api/notes`) : routes GET liste, POST création, GET détail, PUT modification, DELETE suppression ; retourner JSON `{\"status\": \"ok/error\", ...}`": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719658728
+      }
+    ],
+    "2.4 Créer `templates/base.html` avec menu latéral (liens vers toutes les sections) et support thème clair/sombre via variables CSS": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719658847
+      }
+    ],
+    "2.5 Créer `templates/notes.html` : liste des notes + formulaire de création/modification + boîte de dialogue de confirmation de suppression": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719658951
+      }
+    ],
+    "2.6 Créer `static/js/api.js` : wrapper `fetch()` avec affichage automatique du spinner pour toute opération > 500 ms, et `static/js/ui.js` : toggle thème clair/sombre, lecture/écriture dans `localStorage`, appel `POST /api/settings` pour persister le choix côté serveur": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719659049
+      }
+    ],
+    "2.7 Créer `static/css/main.css` : variables CSS `--bg`, `--text`, `--accent` pour thème clair (`[data-theme=\"light\"]`) et sombre (`[data-theme=\"dark\"]`), layout flexbox avec menu latéral fixe, contenu principal sans défilement horizontal à 1280 × 720 px": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719659147
+      }
+    ],
+    "2.8 Écrire `tests/test_notes.py` : tests unitaires `NoteService` (create valide, create titre vide, get inexistant, update, delete, list_all), tests routes HTTP (codes 200/201/400/404)": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719659223
+      }
+    ],
+    "2.9 Écrire le test de propriété Property 1 (idempotence create/delete) avec `hypothesis`": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719659299
+      }
+    ],
+    "3.1 Implémenter `services/search_service.py` méthode `fulltext_search` : requête FTS5 sur `notes_fts`, tri BM25, retour liste de `Note`": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719659394
+      }
+    ],
+    "3.2 Implémenter `rebuild_index()` dans `SearchService` : resynchroniser `notes_fts` depuis la table `notes`": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719659473
+      }
+    ],
+    "3.3 Appeler `rebuild_index()` depuis `NoteService` après chaque création, modification et suppression": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719659554
+      }
+    ],
+    "3.4 Implémenter `filter_by_tag()` dans `SearchService` : jointure `notes → note_tags → tags`": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719659638
+      }
+    ],
+    "3.5 Implémenter `semantic_search()` dans `SearchService` : encoder la requête avec `sentence-transformers/all-MiniLM-L6-v2`, calculer la similarité cosinus avec numpy contre tous les embeddings stockés, retourner top-k": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719659735
+      }
+    ],
+    "3.6 Calculer et stocker l'embedding dans `note_embeddings` lors de chaque création/modification de note": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719659816
+      }
+    ],
+    "3.7 Créer `routes/search.py` : route GET `/api/search?q=...&tag=...` (plein texte + filtre tag) et GET `/api/search/semantic?q=...`": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719659902
+      }
+    ],
+    "3.8 Créer `templates/search.html` : barre de recherche, filtre par tag, liste de résultats, message « Aucune note trouvée » si vide": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719659983
+      }
+    ],
+    "3.9 Écrire `tests/test_search.py` : recherche qui trouve, recherche sans résultat, filtre par tag, recherche sémantique sur données connues, performance (< 2 s sur 1 000 notes générées)": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719660071
+      }
+    ],
+    "3.10 Écrire le test de propriété Property 2 (toute note créée est retrouvable par son titre)": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719660151
+      }
+    ],
+    "4.1 Créer `models/link.py` (dataclass `Link`)": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719660234
+      }
+    ],
+    "4.2 Implémenter `services/graph_service.py` : `add_link`, `remove_link`, `get_neighbors`, `get_full_graph`, `get_local_graph` (voisins directs quand > 500 nœuds)": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719660318
+      }
+    ],
+    "4.3 Créer `routes/graph.py` : GET `/api/graph` (JSON `{nodes, edges}`), POST `/api/graph/links`, DELETE `/api/graph/links`": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719660412
+      }
+    ],
+    "4.4 Copier Vis.js dans `static/vendor/` et créer `static/js/graph.js` : initialiser le réseau Vis.js, gérer le clic sur un nœud (afficher titre + début contenu), appeler l'API pour créer/supprimer des liens": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719660492
+      }
+    ],
+    "4.5 Créer `templates/graph.html` intégrant la vue Vis.js": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719660569
+      }
+    ],
+    "4.6 Écrire `tests/test_graph.py` : add_link, remove_link, contrainte note_a < note_b, get_neighbors, get_local_graph (limite 500 nœuds), tests routes HTTP": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719660650
+      }
+    ],
+    "4.7 Écrire le test de propriété Property 3 (intégrité référentielle : supprimer une note supprime ses liens)": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719660735
+      }
+    ],
+    "5.1 Implémenter `services/ai_service.py` méthode `answer` en mode basique : appeler `SearchService.semantic_search`, construire un résumé des extraits pertinents, retourner `{\"answer\": str, \"sources\": list[Note], \"found\": bool}`": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719660814
+      }
+    ],
+    "5.2 Ajouter dans `AIService` la détection du mode LLM Ollama : si l'URL Ollama est configurée, envoyer le contexte + la question au modèle local et retourner la réponse générée": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719660908
+      }
+    ],
+    "5.3 Créer `routes/ai.py` : POST `/api/ai/ask` retournant `{\"answer\", \"sources\", \"found\"}`": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719660991
+      }
+    ],
+    "5.4 Créer `templates/ai.html` : zone de saisie, bouton Envoyer, zone de réponse avec sources citées en liens cliquables, spinner pendant la génération (utilise `api.js` existant)": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719661135
+      }
+    ],
+    "5.5 Écrire `tests/test_ai.py` : réponse trouvée avec sources, cas sans résultat (réponse `found: false`), réponse avec Ollama désactivé": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719661227
+      }
+    ],
+    "6.1 Implémenter `services/dashboard_service.py` : `get_stats()` retournant totaux (notes, tags, liens), top 10 tags, activité par semaine sur 12 semaines, 5 notes récentes": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719661305
+      }
+    ],
+    "6.2 Créer `routes/dashboard.py` : GET `/api/dashboard/stats` (JSON)": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719661388
+      }
+    ],
+    "6.3 Copier Chart.js dans `static/vendor/` et créer `static/js/dashboard.js` : graphique en barres (activité hebdo) et liste top tags avec Chart.js": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719661464
+      }
+    ],
+    "6.4 Créer `templates/dashboard.html` : compteurs, graphiques, liste des notes récentes": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719661541
+      }
+    ],
+    "6.5 Écrire des tests vérifiant que `get_stats()` retourne les bonnes valeurs sur un jeu de données connu et que la route répond en < 3 s sur 1 000 notes": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719661617
+      }
+    ],
+    "7.1 Implémenter `services/backup_service.py` : `create_backup` (copie SQLite + chiffrement AES-256-GCM avec pycryptodome), `restore_backup` (vérification intégrité SQLite avant remplacement), `list_backups`, `rotate_backups` (garder les 10 plus récentes)": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719661711
+      }
+    ],
+    "7.2 Ajouter dans `BackupService` la planification APScheduler pour sauvegardes automatiques quotidiennes/hebdomadaires/désactivées, configurables depuis la table `config`": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719661800
+      }
+    ],
+    "7.3 Créer `routes/backup.py` : POST `/api/backup/create`, POST `/api/backup/restore`, GET `/api/backup/list`": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719661888
+      }
+    ],
+    "7.4 Créer `templates/backup.html` : liste des sauvegardes disponibles, bouton Créer, bouton Restaurer avec confirmation obligatoire, sélecteur de fréquence automatique": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719661982
+      }
+    ],
+    "7.5 Implémenter `services/auth_service.py` : `set_password` (hash bcrypt coût 12), `verify_password`, `is_session_valid` (expiration 30 min), décorateur `@login_required`": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719662062
+      }
+    ],
+    "7.6 Créer `routes/auth.py` : GET/POST `/login`, POST `/logout`, appliquer `@login_required` sur toutes les routes existantes": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719662147
+      }
+    ],
+    "7.7 Créer `templates/login.html` et `templates/settings.html` : formulaire mot de passe, options chiffrement, sélecteur de thème, fréquence de sauvegarde": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719662231
+      }
+    ],
+    "7.8 Écrire `tests/test_backup.py` : create_backup, restore_backup, rotation (Property 4), fichier corrompu → erreur sans modification de la DB, chiffrement/déchiffrement cohérent": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719662319
+      }
+    ],
+    "7.9 Écrire `tests/test_auth.py` : set_password, verify_password (bon/mauvais), hash ≠ mot de passe (Property 5), expiration session, routes protégées redirigent vers login": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719662408
+      }
+    ],
+    "7.10 Écrire le test de propriété Property 4 (rotation sauvegardes ≤ 10) avec `hypothesis`": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719662501
+      }
+    ],
+    "7.11 Écrire le test de propriété Property 5 (hash ≠ mot de passe) avec `hypothesis`": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719662576
+      }
+    ],
+    "8.1 Créer `models/plugin_manifest.py` et l'interface abstraite `NexoraPlugin` + `NexoraAPI` dans `services/plugin_service.py`": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719662655
+      }
+    ],
+    "8.2 Implémenter `PluginService` : `discover` (scan `plugins/` pour `manifest.json`), `load` (import dynamique isolé dans son propre espace de noms, `on_load` dans try/except), `unload` (`on_unload` + retrait du registre)": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719662736
+      }
+    ],
+    "8.3 Créer `routes/plugins.py` : GET `/plugins`, POST `/api/plugins/<id>/enable`, POST `/api/plugins/<id>/disable`": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719662827
+      }
+    ],
+    "8.4 Créer `templates/plugins.html` : liste des plugins avec statut activé/désactivé, bouton activer/désactiver": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719662901
+      }
+    ],
+    "8.5 Créer un plugin d'exemple dans `plugins/example_plugin/` implémentant `NexoraPlugin` (affiche un message dans les logs)": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719663005
+      }
+    ],
+    "8.6 Écrire `tests/test_plugins.py` : discover trouve les plugins, load réussit sur un plugin valide, plugin qui plante → désactivé + erreur loguée + app continue, unload retire le plugin du registre": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719663104
+      }
+    ],
+    "8.7 Créer `requirements.txt` listant toutes les dépendances avec leurs versions minimales : `flask`, `flask-session`, `sentence-transformers`, `numpy`, `pycryptodome`, `bcrypt`, `apscheduler`, `pytest`, `pytest-cov`, `hypothesis`": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719663210
+      }
+    ],
+    "8.8 Écrire un test CSS/layout vérifiant que chaque page HTML générée ne contient pas de style `overflow-x: scroll` ni d'éléments avec une largeur fixe > 1280 px ; ajouter ce test à `tests/test_ui.py`": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719663314
+      }
+    ],
+    "8.9 Ajouter un gestionnaire Flask 404 et 500 retournant des pages d'erreur cohérentes avec le design": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719663463
+      }
+    ],
+    "8.10 Exécuter `pytest --cov=. --cov-report=html tests/` et vérifier que la couverture globale atteint ≥ 70 % sur les services et les routes": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719663563
+      }
+    ],
+    "8.11 Créer `README.md` à la racine : instructions d'installation (`pip install -r requirements.txt`), démarrage (`python app.py`), structure du projet expliquée en termes simples pour un débutant": [
+      {
+        "executionId": "d9491469-fb99-4d37-bdba-c0eec43c51ee",
+        "chatSessionId": "sess_06a5e27c-53df-43f6-acfb-df44f05d0218",
+        "timestamp": 1798719663636
+      }
+    ]
+  }
+}
